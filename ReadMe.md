@@ -1,4 +1,7 @@
 # README - PowerShell Deployment Extension Kit
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 April 2019
 
 Welcome to PowerShell Deployment (PSD)
